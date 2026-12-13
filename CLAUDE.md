@@ -25,7 +25,6 @@ The games use a mix of frameworks — there is no single standard:
 - **bulls-and-cows** — React (functional components + hooks), uses lodash for shuffle, game logic in `src/game.js`
 - **memory-game** — AngularJS 1.x (loaded from CDN), game logic in `src/game.js`, controller in `src/app.js`
 - **minesweeper** — AngularJS 1.x (loaded from CDN), game logic in `src/game.js` (cell, minefield, game-state), controller in `src/app.js`
-- **sudoku-solver** — AngularJS 1.x (loaded from CDN), monolithic single-file `app.js`, solves 16x16 variant
 - **tapper** — Vanilla JS with Canvas 2D API, sprite-based arcade game with state machine, sound manager, and resource loader
 
 ### Key Patterns
